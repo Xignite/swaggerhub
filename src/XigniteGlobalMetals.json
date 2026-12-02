@@ -2,7 +2,7 @@
   "openapi": "3.0.4",
   "info": {
     "title": "XigniteGlobalMetals",
-    "version": "1.0.5"
+    "version": "1.0.6"
   },
   "servers": [
     {
@@ -1324,8 +1324,7 @@
               }
             ]
           }
-        },
-        "additionalProperties": false
+        }
       },
       "Metal": {
         "type": "object",
@@ -1349,8 +1348,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "Metals": {
         "allOf": [
@@ -1367,8 +1365,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1428,8 +1425,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1521,8 +1517,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1586,8 +1581,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1643,8 +1637,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1688,8 +1681,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1716,8 +1708,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ChartBar": {
         "type": "object",
@@ -1786,8 +1777,7 @@
             "type": "number",
             "format": "double"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "MetalChartBars": {
         "allOf": [
@@ -1820,8 +1810,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1873,8 +1862,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1906,8 +1894,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       }
