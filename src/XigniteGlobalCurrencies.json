@@ -2,7 +2,7 @@
   "openapi": "3.0.4",
   "info": {
     "title": "XigniteGlobalCurrencies",
-    "version": "1.0.9"
+    "version": "1.0.10"
   },
   "servers": [
     {
@@ -1733,7 +1733,8 @@
               }
             ]
           }
-        }
+        },
+        "additionalProperties": false
       },
       "Country": {
         "type": "object",
@@ -1746,7 +1747,8 @@
             "type": "string",
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "Currency": {
         "type": "object",
@@ -1780,7 +1782,8 @@
             },
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "Currencies": {
         "allOf": [
@@ -1797,7 +1800,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -1849,7 +1853,8 @@
                 "type": "string",
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -1909,7 +1914,8 @@
                 "type": "string",
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -1924,7 +1930,8 @@
             "type": "number",
             "format": "double"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "RateTableLine": {
         "type": "object",
@@ -1940,7 +1947,8 @@
             },
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "RateTable": {
         "allOf": [
@@ -1957,7 +1965,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -1975,7 +1984,8 @@
             "type": "string",
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "OfficialCountry": {
         "type": "object",
@@ -1991,7 +2001,8 @@
             },
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "OfficialRates": {
         "allOf": [
@@ -2008,7 +2019,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2068,7 +2080,8 @@
                 "type": "number",
                 "format": "double"
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2124,7 +2137,8 @@
                 "type": "number",
                 "format": "double"
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2143,7 +2157,8 @@
             "type": "string",
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "ChartBar": {
         "type": "object",
@@ -2212,7 +2227,8 @@
             "type": "number",
             "format": "double"
           }
-        }
+        },
+        "additionalProperties": false
       },
       "CurrencyChartBars": {
         "allOf": [
@@ -2245,7 +2261,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2269,7 +2286,8 @@
                 "type": "string",
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2295,12 +2313,9 @@
           "Points": {
             "type": "number",
             "format": "double"
-          },
-          "Expiration": {
-            "type": "string",
-            "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "ForwardRate": {
         "allOf": [
@@ -2341,7 +2356,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       },
@@ -2367,7 +2383,8 @@
             },
             "nullable": true
           }
-        }
+        },
+        "additionalProperties": false
       },
       "ForwardRateList": {
         "allOf": [
@@ -2384,7 +2401,8 @@
                 },
                 "nullable": true
               }
-            }
+            },
+            "additionalProperties": false
           }
         ]
       }
