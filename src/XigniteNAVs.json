@@ -2,7 +2,7 @@
   "openapi": "3.0.4",
   "info": {
     "title": "XigniteNAVs",
-    "version": "2.0.7"
+    "version": "2.0.8"
   },
   "servers": [
     {
@@ -1204,8 +1204,7 @@
               }
             ]
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SymbolType": {
         "enum": [
@@ -1277,8 +1276,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1298,8 +1296,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1327,8 +1324,7 @@
             "type": "number",
             "format": "double"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "DividendHistory": {
         "allOf": [
@@ -1349,8 +1345,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1401,8 +1396,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1462,8 +1456,7 @@
                 "type": "string",
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1490,8 +1483,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1559,8 +1551,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1606,8 +1597,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1637,8 +1627,7 @@
                 ],
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1682,8 +1671,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1710,8 +1698,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1739,8 +1726,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1779,8 +1765,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1803,8 +1788,7 @@
             ],
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ExchangeSplitsList": {
         "allOf": [
@@ -1821,14 +1805,34 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
       "AdjustmentFactor": {
         "type": "object",
-        "additionalProperties": false
+        "properties": {
+          "Event": {
+            "type": "string",
+            "nullable": true
+          },
+          "Exdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "EventDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "Factor": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "CumulativeAdjustmentFactor": {
+            "type": "number",
+            "format": "decimal"
+          }
+        }
       },
       "AdjustmentFactors": {
         "allOf": [
@@ -1853,8 +1857,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       }
