@@ -2,7 +2,7 @@
   "openapi": "3.0.4",
   "info": {
     "title": "XigniteGlobalHistorical",
-    "version": "3.0.11"
+    "version": "3.0.12"
   },
   "servers": [
     {
@@ -1476,8 +1476,16 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
+      },
+      "OutcomeTypes": {
+        "enum": [
+          "Success",
+          "SystemError",
+          "RequestError",
+          "RegistrationError"
+        ],
+        "type": "string"
       },
       "ExchangeList": {
         "type": "object",
@@ -1488,9 +1496,27 @@
               "$ref": "#/components/schemas/ExchangeDescription"
             },
             "nullable": true
+          },
+          "Outcome": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/OutcomeTypes"
+              }
+            ]
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Identity": {
+            "type": "string",
+            "nullable": true
+          },
+          "Delay": {
+            "type": "number",
+            "format": "double"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SecurityDescription": {
         "type": "object",
@@ -1511,8 +1537,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SymbolList": {
         "type": "object",
@@ -1531,9 +1556,27 @@
               "$ref": "#/components/schemas/SecurityDescription"
             },
             "nullable": true
+          },
+          "Outcome": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/OutcomeTypes"
+              }
+            ]
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Identity": {
+            "type": "string",
+            "nullable": true
+          },
+          "Delay": {
+            "type": "number",
+            "format": "double"
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SymbolChange": {
         "type": "object",
@@ -1578,8 +1621,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SymbolChangeList": {
         "type": "object",
@@ -1594,18 +1636,27 @@
               "$ref": "#/components/schemas/SymbolChange"
             },
             "nullable": true
+          },
+          "Outcome": {
+            "allOf": [
+              {
+                "$ref": "#/components/schemas/OutcomeTypes"
+              }
+            ]
+          },
+          "Message": {
+            "type": "string",
+            "nullable": true
+          },
+          "Identity": {
+            "type": "string",
+            "nullable": true
+          },
+          "Delay": {
+            "type": "number",
+            "format": "double"
           }
-        },
-        "additionalProperties": false
-      },
-      "OutcomeTypes": {
-        "enum": [
-          "Success",
-          "SystemError",
-          "RequestError",
-          "RegistrationError"
-        ],
-        "type": "string"
+        }
       },
       "Common": {
         "type": "object",
@@ -1629,8 +1680,7 @@
               }
             ]
           }
-        },
-        "additionalProperties": false
+        }
       },
       "EventSymbol": {
         "type": "object",
@@ -1659,8 +1709,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "SymbolsWithAdjustedFactorsList": {
         "allOf": [
@@ -1677,8 +1726,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1741,8 +1789,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "CashDividend": {
         "type": "object",
@@ -1779,8 +1826,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "CashDividendHistory": {
         "allOf": [
@@ -1833,8 +1879,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1857,8 +1902,7 @@
             ],
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ExchangeDividendsList": {
         "allOf": [
@@ -1887,8 +1931,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1916,8 +1959,7 @@
                 "type": "number",
                 "format": "double"
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1956,8 +1998,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -1980,8 +2021,7 @@
             ],
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "ExchangeSplitsList": {
         "allOf": [
@@ -1998,8 +2038,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -2083,8 +2122,7 @@
             "type": "string",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "GlobalHistoricalQuote": {
         "allOf": [
@@ -2118,8 +2156,7 @@
                 ],
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -2162,14 +2199,34 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
       "AdjustmentFactor": {
         "type": "object",
-        "additionalProperties": false
+        "properties": {
+          "Event": {
+            "type": "string",
+            "nullable": true
+          },
+          "Exdate": {
+            "type": "string",
+            "nullable": true
+          },
+          "EventDescription": {
+            "type": "string",
+            "nullable": true
+          },
+          "Factor": {
+            "type": "number",
+            "format": "decimal"
+          },
+          "CumulativeAdjustmentFactor": {
+            "type": "number",
+            "format": "decimal"
+          }
+        }
       },
       "AdjustmentFactors": {
         "allOf": [
@@ -2194,8 +2251,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
@@ -2259,8 +2315,7 @@
             "format": "double",
             "nullable": true
           }
-        },
-        "additionalProperties": false
+        }
       },
       "GlobalHistoricalVWAPs": {
         "allOf": [
@@ -2297,8 +2352,7 @@
                 },
                 "nullable": true
               }
-            },
-            "additionalProperties": false
+            }
           }
         ]
       },
